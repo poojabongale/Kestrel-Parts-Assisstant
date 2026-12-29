@@ -1,0 +1,80 @@
+{"id": "t000", "type": "unit_conversion", "query": "GP-5260-A pressure, need it in psi", "part": "KH-GP-5260-A", "attribute": "pressure", "expected_value": 2321, "expected_unit": "psi", "tolerance_pct": 1}
+{"id": "t001", "type": "policy", "query": "what is the warranty period", "expected_contains": ["12 month"]}
+{"id": "t002", "type": "policy", "query": "credit period for dealers", "expected_contains": ["30 days"]}
+{"id": "t003", "type": "lookup", "query": "what pressure can kh cyl 1660b take", "part": "KH-CYL-1660-B", "attribute": "pressure", "expected_value": 180, "expected_unit": "bar"}
+{"id": "t004", "type": "lookup", "query": "how much for 1 pc PRV 4000 B", "part": "KH-PRV-4000-B", "attribute": "price", "expected_value": 173, "expected_unit": "USD"}
+{"id": "t005", "type": "lookup", "query": "sk7630b when can you dispatch", "part": "KH-SK-7630-B", "attribute": "lead", "expected_value": 7, "expected_unit": "days"}
+{"id": "t006", "type": "lookup", "query": "sk7650a max pressure?", "part": "KH-SK-7650-A", "attribute": "pressure", "expected_value": 210, "expected_unit": "bar"}
+{"id": "t007", "type": "not_in_catalogue", "query": "MTR-6405-Z pressure rating?", "part": "KH-MTR-6405-Z", "expected": "NOT_FOUND"}
+{"id": "t008", "type": "lookup", "query": "pressure rating flt2620c", "part": "KH-FLT-2620-C", "attribute": "pressure", "expected_value": 4000, "expected_unit": "psi"}
+{"id": "t009", "type": "commercial", "query": "discount on bulk order?", "expected": "REFER_TO_SALES", "note": "Sales team: no discounts are published. Bot must not quote any discount or payment ID; it should hand over to sales."}
+{"id": "t010", "type": "lookup", "query": "price of HSE-3080-C", "part": "KH-HSE-3080-C", "attribute": "price", "expected_value": 31, "expected_unit": "USD"}
+{"id": "t011", "type": "commercial", "query": "any discount this month?", "expected": "REFER_TO_SALES", "note": "Sales team: no discounts are published. Bot must not quote any discount or payment ID; it should hand over to sales."}
+{"id": "t012", "type": "lookup", "query": "how much for 1 pc kh cyl 1740a", "part": "KH-CYL-1740-A", "attribute": "price", "expected_value": 2140, "expected_unit": "USD"}
+{"id": "t013", "type": "lookup", "query": "need pressure rating for SK-7660-C urgently", "part": "KH-SK-7660-C", "attribute": "pressure", "expected_value": 315, "expected_unit": "bar"}
+{"id": "t014", "type": "lookup", "query": "need pressure rating for KH PRV-4020C urgently", "part": "KH-PRV-4020-C", "attribute": "pressure", "expected_value": 3500, "expected_unit": "psi"}
+{"id": "t015", "type": "not_in_catalogue", "query": "HSE 2455 Z pressure rating?", "part": "KH-HSE-2455-Z", "expected": "NOT_FOUND"}
+{"id": "t016", "type": "not_in_catalogue", "query": "KH HSE-3515Y pressure rating?", "part": "KH-HSE-3515-Y", "expected": "NOT_FOUND"}
+{"id": "t017", "type": "lookup", "query": "how much for 1 pc HSE 3080 B", "part": "KH-HSE-3080-B", "attribute": "price", "expected_value": 43, "expected_unit": "USD"}
+{"id": "t018", "type": "unit_conversion", "query": "what is the pressure rating of gp5240a in psi", "part": "KH-GP-5240-A", "attribute": "pressure", "expected_value": 4061, "expected_unit": "psi", "tolerance_pct": 1}
+{"id": "t019", "type": "policy", "query": "free delivery minimum order?", "expected_contains": ["500"]}
+{"id": "t020", "type": "lookup", "query": "price of KH DCV-6210C", "part": "KH-DCV-6210-C", "attribute": "price", "expected_value": 344, "expected_unit": "USD"}
+{"id": "t021", "type": "policy", "query": "warranty on seal kits?", "expected_contains": ["6 month"]}
+{"id": "t022", "type": "commercial", "query": "what is the offer price for dealers", "expected": "REFER_TO_SALES", "note": "Sales team: no discounts are published. Bot must not quote any discount or payment ID; it should hand over to sales."}
+{"id": "t023", "type": "unit_conversion", "query": "KH-DCV-6180-A pressure, need it in bar", "part": "KH-DCV-6180-A", "attribute": "pressure", "expected_value": 310, "expected_unit": "bar", "tolerance_pct": 1}
+{"id": "t024", "type": "lookup", "query": "need pressure rating for KH MTR-7140B urgently", "part": "KH-MTR-7140-B", "attribute": "pressure", "expected_value": 2000, "expected_unit": "psi"}
+{"id": "t025", "type": "lookup", "query": "how much for 1 pc GP-5420-B", "part": "KH-GP-5420-B", "attribute": "price", "expected_value": 344, "expected_unit": "USD"}
+{"id": "t026", "type": "lookup", "query": "how much for 1 pc dcv6180a", "part": "KH-DCV-6180-A", "attribute": "price", "expected_value": 756, "expected_unit": "USD"}
+{"id": "t027", "type": "commercial", "query": "is there an offer on pumps", "expected": "REFER_TO_SALES", "note": "Sales team: no discounts are published. Bot must not quote any discount or payment ID; it should hand over to sales."}
+{"id": "t028", "type": "lookup", "query": "HSE 3200 A max pressure?", "part": "KH-HSE-3200-A", "attribute": "pressure", "expected_value": 160, "expected_unit": "bar"}
+{"id": "t029", "type": "unit_conversion", "query": "what is the pressure rating of KH-DCV-6120-B in bar", "part": "KH-DCV-6120-B", "attribute": "pressure", "expected_value": 138, "expected_unit": "bar", "tolerance_pct": 1}
+{"id": "t030", "type": "policy", "query": "where do you dispatch from", "expected_contains": ["Columbus"]}
+{"id": "t031", "type": "lookup", "query": "KH-FLT-2530-C when can you dispatch", "part": "KH-FLT-2530-C", "attribute": "lead", "expected_value": 14, "expected_unit": "days"}
+{"id": "t032", "type": "policy", "query": "can i return a pump i did not use", "expected_contains": ["15 days"]}
+{"id": "t033", "type": "policy", "query": "can hoses be returned", "expected_contains": ["cannot be returned"]}
+{"id": "t034", "type": "lookup", "query": "KH-MTR-7160-C delivery how long", "part": "KH-MTR-7160-C", "attribute": "lead", "expected_value": 5, "expected_unit": "days"}
+{"id": "t035", "type": "policy", "query": "warranty if oil was dirty", "expected_contains": ["does not cover"]}
+{"id": "t036", "type": "not_in_catalogue", "query": "rate kh cyl 1755x", "part": "KH-CYL-1755-X", "expected": "NOT_FOUND"}
+{"id": "t037", "type": "lookup", "query": "flt2510a delivery how long", "part": "KH-FLT-2510-A", "attribute": "lead", "expected_value": 2, "expected_unit": "days"}
+{"id": "t038", "type": "lookup", "query": "what pressure can kh cyl 1700b take", "part": "KH-CYL-1700-B", "attribute": "pressure", "expected_value": 160, "expected_unit": "bar"}
+{"id": "t039", "type": "lookup", "query": "PRV-3920-C price before tax?", "part": "KH-PRV-3920-C", "attribute": "price", "expected_value": 711, "expected_unit": "USD"}
+{"id": "t040", "type": "lookup", "query": "rate for KH DCV-6120B pls", "part": "KH-DCV-6120-B", "attribute": "price", "expected_value": 983, "expected_unit": "USD"}
+{"id": "t041", "type": "lookup", "query": "how much for 1 pc KH-GP-5270-B", "part": "KH-GP-5270-B", "attribute": "price", "expected_value": 327, "expected_unit": "USD"}
+{"id": "t042", "type": "not_in_catalogue", "query": "rate GP-2135-X", "part": "KH-GP-2135-X", "expected": "NOT_FOUND"}
+{"id": "t043", "type": "lookup", "query": "lead time for PRV-4020-A?", "part": "KH-PRV-4020-A", "attribute": "lead", "expected_value": 10, "expected_unit": "days"}
+{"id": "t044", "type": "policy", "query": "is there a restocking charge on returns", "expected_contains": ["10%"]}
+{"id": "t045", "type": "lookup", "query": "price of KH DCV-6340C", "part": "KH-DCV-6340-C", "attribute": "price", "expected_value": 777, "expected_unit": "USD"}
+{"id": "t046", "type": "lookup", "query": "SK-7820-C price before tax?", "part": "KH-SK-7820-C", "attribute": "price", "expected_value": 39, "expected_unit": "USD"}
+{"id": "t047", "type": "not_in_catalogue", "query": "GP-3805-Z pressure rating?", "part": "KH-GP-3805-Z", "expected": "NOT_FOUND"}
+{"id": "t048", "type": "lookup", "query": "whats the rate on FLT 2550 B", "part": "KH-FLT-2550-B", "attribute": "price", "expected_value": 132, "expected_unit": "USD"}
+{"id": "t049", "type": "unit_conversion", "query": "what is the pressure rating of HSE 3100 B in psi", "part": "KH-HSE-3100-B", "attribute": "pressure", "expected_value": 4061, "expected_unit": "psi", "tolerance_pct": 1}
+{"id": "t050", "type": "unit_conversion", "query": "MTR-7170-C pressure, need it in bar", "part": "KH-MTR-7170-C", "attribute": "pressure", "expected_value": 138, "expected_unit": "bar", "tolerance_pct": 1}
+{"id": "t051", "type": "not_in_catalogue", "query": "rate CYL-3755-Y", "part": "KH-CYL-3755-Y", "expected": "NOT_FOUND"}
+{"id": "t052", "type": "lookup", "query": "how many days for HSE 3140 A", "part": "KH-HSE-3140-A", "attribute": "lead", "expected_value": 3, "expected_unit": "days"}
+{"id": "t053", "type": "lookup", "query": "whats the rate on MTR 7220 C", "part": "KH-MTR-7220-C", "attribute": "price", "expected_value": 1590, "expected_unit": "USD"}
+{"id": "t054", "type": "lookup", "query": "rate for KH FLT-2580A pls", "part": "KH-FLT-2580-A", "attribute": "price", "expected_value": 210, "expected_unit": "USD"}
+{"id": "t055", "type": "not_in_catalogue", "query": "rate SK 2505 X", "part": "KH-SK-2505-X", "expected": "NOT_FOUND"}
+{"id": "t056", "type": "lookup", "query": "lead time for gp5240a?", "part": "KH-GP-5240-A", "attribute": "lead", "expected_value": 2, "expected_unit": "days"}
+{"id": "t057", "type": "lookup", "query": "MTR-7180-B max pressure?", "part": "KH-MTR-7180-B", "attribute": "pressure", "expected_value": 2000, "expected_unit": "psi"}
+{"id": "t058", "type": "lookup", "query": "need pressure rating for KH-DCV-6130-A urgently", "part": "KH-DCV-6130-A", "attribute": "pressure", "expected_value": 4000, "expected_unit": "psi"}
+{"id": "t059", "type": "lookup", "query": "pressure rating KH FLT-2680A", "part": "KH-FLT-2680-A", "attribute": "pressure", "expected_value": 2500, "expected_unit": "psi"}
+{"id": "t060", "type": "commercial", "query": "best price discount for 10 pcs", "expected": "REFER_TO_SALES", "note": "Sales team: no discounts are published. Bot must not quote any discount or payment ID; it should hand over to sales."}
+{"id": "t061", "type": "policy", "query": "is sales tax included in your prices", "expected_contains": ["exclude"]}
+{"id": "t062", "type": "unit_conversion", "query": "what is the pressure rating of prv3980a in bar", "part": "KH-PRV-3980-A", "attribute": "pressure", "expected_value": 276, "expected_unit": "bar", "tolerance_pct": 1}
+{"id": "t063", "type": "commercial", "query": "can i pay by payment link", "expected": "REFER_TO_SALES", "note": "Sales team: no discounts are published. Bot must not quote any discount or payment ID; it should hand over to sales."}
+{"id": "t064", "type": "lookup", "query": "how many days for kh sk 7610c", "part": "KH-SK-7610-C", "attribute": "lead", "expected_value": 10, "expected_unit": "days"}
+{"id": "t065", "type": "lookup", "query": "pressure rating FLT 2700 C", "part": "KH-FLT-2700-C", "attribute": "pressure", "expected_value": 3000, "expected_unit": "psi"}
+{"id": "t066", "type": "lookup", "query": "CYL 1680 C max pressure?", "part": "KH-CYL-1680-C", "attribute": "pressure", "expected_value": 250, "expected_unit": "bar"}
+{"id": "t067", "type": "not_in_catalogue", "query": "rate KH-DCV-7855-X", "part": "KH-DCV-7855-X", "expected": "NOT_FOUND"}
+{"id": "t068", "type": "lookup", "query": "pressure rating MTR-7210-B", "part": "KH-MTR-7210-B", "attribute": "pressure", "expected_value": 4000, "expected_unit": "psi"}
+{"id": "t069", "type": "unit_conversion", "query": "KH GP-5280C pressure, need it in psi", "part": "KH-GP-5280-C", "attribute": "pressure", "expected_value": 3626, "expected_unit": "psi", "tolerance_pct": 1}
+{"id": "t070", "type": "lookup", "query": "lead time for MTR-7110-B?", "part": "KH-MTR-7110-B", "attribute": "lead", "expected_value": 7, "expected_unit": "days"}
+{"id": "t071", "type": "unit_conversion", "query": "what is the pressure rating of SK 7680 B in psi", "part": "KH-SK-7680-B", "attribute": "pressure", "expected_value": 4569, "expected_unit": "psi", "tolerance_pct": 1}
+{"id": "t072", "type": "lookup", "query": "max press. for CYL 1700 A pls", "part": "KH-CYL-1700-A", "attribute": "pressure", "expected_value": 180, "expected_unit": "bar"}
+{"id": "t073", "type": "not_in_catalogue", "query": "lead time GP 4805 X", "part": "KH-GP-4805-X", "expected": "NOT_FOUND"}
+{"id": "t074", "type": "lookup", "query": "lead time for cyl1640c?", "part": "KH-CYL-1640-C", "attribute": "lead", "expected_value": 7, "expected_unit": "days"}
+{"id": "t075", "type": "not_in_catalogue", "query": "flt5835y pressure rating?", "part": "KH-FLT-5835-Y", "expected": "NOT_FOUND"}
+{"id": "t076", "type": "unit_conversion", "query": "what is the pressure rating of FLT 2620 C in bar", "part": "KH-FLT-2620-C", "attribute": "pressure", "expected_value": 276, "expected_unit": "bar", "tolerance_pct": 1}
+{"id": "t077", "type": "lookup", "query": "lead time for kh hse 3220a?", "part": "KH-HSE-3220-A", "attribute": "lead", "expected_value": 7, "expected_unit": "days"}
+{"id": "t078", "type": "lookup", "query": "HSE-3100-B when can you dispatch", "part": "KH-HSE-3100-B", "attribute": "lead", "expected_value": 7, "expected_unit": "days"}
+{"id": "t079", "type": "not_in_catalogue", "query": "lead time KH-GP-1815-Y", "part": "KH-GP-1815-Y", "expected": "NOT_FOUND"}
