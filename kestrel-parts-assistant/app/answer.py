@@ -96,25 +96,30 @@ def extract_part_id(question: str) -> str | None:
     return f"KH-{family.upper()}-{number}-{suffix.upper()}"
 
 
+
 def detect_attribute(question: str) -> str | None:
-    """Identify which product attribute the customer wants."""
+    """Identify the attribute the customer is explicitly asking for."""
     q = question.lower()
 
-    # Check pressure first because 'bar' and 'psi' indicate pressure.
-    for word in KEYWORDS["pressure"]:
-        if word in q:
-            return "pressure"
+    # Price-related intent takes priority over product terminology.
+    if any(word in q for word in [
+        "price", "rate", "cost", "how much"
+    ]):
+        return "price"
 
-    for word in KEYWORDS["price"]:
-        if word in q:
-            return "price"
+    # Delivery and lead-time intent.
+    if any(word in q for word in [
+        "lead time", "delivery", "dispatch", "how many days", "when can"
+    ]):
+        return "lead"
 
-    for word in KEYWORDS["lead"]:
-        if word in q:
-            return "lead"
+    # Pressure-related intent.
+    if any(word in q for word in [
+        "pressure", "bar", "psi"
+    ]):
+        return "pressure"
 
     return None
-
 
 def find_product_row(part_id: str) -> dict | None:
     """Find the exact product row, checking retrieved chunks first."""

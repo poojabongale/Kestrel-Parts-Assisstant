@@ -1,0 +1,22 @@
+run_eval.py
+    In just a few lines:
+    1. Loads all 120 questions from golden.jsonl.
+    2. Sends each question to the retrieval system.
+    3. Retrieves the top 10 matching documents.
+    4. Checks whether the expected document (doc) appears in those results.
+    5. Counts successful retrievals and calculates the percentage.
+    Important finding: Although your dataset contains the expected answer field, the evaluation code never uses it!
+
+    So, the reported 100% only means that all 120 expected documents appeared in the top 10 results. It does not mean all 120 customer answers were correct.
+
+
+Component	Purpose	Potential weakness
+chunker.py	--Splits documents--	Can split related information
+retriever.py:	Finds relevant chunks	Product numbers discarded
+answer.py:	Extracts answers	Can extract incorrect values
+cli.py:	Displays answers	No additional validation
+run_eval.py:	Evaluates retrieval	Doesn't check answers
+
+
+--to get the retrieved chunks for a question
+python -c "from app.retriever import search; q='What is the price of KH-MTR-7180-B in the MTR Series Orbital Motors price list?'; results=search(q,k=10); [print(f'\nRank: {i+1} | Doc: {r[\"doc\"]} | Chunk: {r[\"chunk_id\"]} | Score: {r[\"score\"]:.4f}\n{r[\"text\"]}') for i,r in enumerate(results)]"
